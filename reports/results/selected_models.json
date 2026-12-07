@@ -1,0 +1,107 @@
+{
+  "TF-IDF": {
+    "text_col": "clean",
+    "dense": false,
+    "models": {
+      "logistic_regression": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "solver": "lbfgs"
+      },
+      "linear_svm": {
+        "C": 0.05,
+        "class_weight": "balanced"
+      },
+      "decision_tree": {
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 7,
+        "min_samples_split": 2
+      }
+    }
+  },
+  "TF-IDF, raw text": {
+    "text_col": "text",
+    "dense": false,
+    "models": {
+      "logistic_regression": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "solver": "liblinear"
+      },
+      "decision_tree": {
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 4,
+        "min_samples_split": 2
+      },
+      "linear_svm": {
+        "C": 0.05,
+        "class_weight": "balanced"
+      }
+    }
+  },
+  "W2V mean": {
+    "text_col": "clean",
+    "dense": true,
+    "models": {
+      "logistic_regression": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "solver": "lbfgs"
+      },
+      "linear_svm": {
+        "C": 0.05,
+        "class_weight": "balanced"
+      },
+      "decision_tree": {
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 4,
+        "min_samples_split": 2
+      }
+    }
+  },
+  "W2V TF-IDF": {
+    "text_col": "clean",
+    "dense": true,
+    "models": {
+      "logistic_regression": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "solver": "lbfgs"
+      },
+      "linear_svm": {
+        "C": 0.05,
+        "class_weight": "balanced"
+      },
+      "decision_tree": {
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 4,
+        "min_samples_split": 2
+      }
+    }
+  },
+  "W2V mean, unstemmed": {
+    "text_col": "clean_nostem",
+    "dense": true,
+    "models": {
+      "logistic_regression": {
+        "C": 2,
+        "class_weight": "balanced",
+        "solver": "liblinear"
+      },
+      "linear_svm": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "mlp": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          100
+        ]
+      }
+    }
+  }
+}
