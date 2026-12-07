@@ -1,0 +1,17 @@
+# Tested with Python 3.11 on macOS (Apple M2). Install with: pip install -r requirements.txt && pip install -e .
+numpy==2.4.6
+pandas==3.1.2
+pyarrow==26.0.1
+scipy==1.17.1
+scikit-learn==1.9.1
+nltk==3.10.4
+spacy==3.8.18
+gensim==4.4.0
+torch==2.15.0
+transformers==5.27.0
+accelerate==1.16.0
+matplotlib==3.11.2
+jupyter==1.1.1
+nbconvert==7.17.2
+ipykernel==7.4.0
+pytest==9.2.0
